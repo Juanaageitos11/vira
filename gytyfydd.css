@@ -1,0 +1,136 @@
+/* --- ESTILOS GENERALES --- */
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    margin: 0;
+    background-color: #fff;
+    color: #333;
+  }
+  
+  /* --- HEADER --- */
+  .header {
+    background-color: #EDB8AB;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 12px 30px;
+    flex-wrap: wrap;
+  }
+  
+  .logo-container {
+    display: flex;
+    align-items: center;
+  }
+  
+  .logo {
+    height: 55px;
+    margin-right: 10px;
+  }
+  
+  .brand {
+    font-size: 1.8em;
+    color: #379683;
+    margin: 0;
+    letter-spacing: 1px;
+  }
+  
+  .menu a {
+    text-decoration: none;
+    color: #379683;
+    font-weight: bold;
+    margin-left: 20px;
+    transition: 0.2s;
+  }
+  
+  .menu a:hover {
+    text-decoration: underline;
+  }
+  
+  /* --- CONTENIDO PRINCIPAL --- */
+  .container {
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 0 20px;
+  }
+  
+  .titulo-seccion {
+    text-align: center;
+    color: #379683;
+    margin-bottom: 30px;
+  }
+  
+  /* --- PRODUCTOS --- */
+  .producto {
+    display: flex;
+    align-items: center;
+    background: #fdfdfd;
+    border: 1px solid #eee;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+    overflow: hidden;
+    transition: transform 0.2s ease;
+  }
+  
+  .producto:hover {
+    transform: scale(1.01);
+  }
+  
+  .producto img {
+    width: 180px;
+    height: 180px;
+    object-fit: cover;
+  }
+  
+  .info {
+    padding: 15px 20px;
+    flex: 1;
+  }
+  
+  .info h3 {
+    margin: 0;
+    color: #379683;
+  }
+  
+  .precio {
+    color: #444;
+    font-weight: bold;
+    margin-top: 5px;
+  }
+  
+  .btn {
+    display: inline-block;
+    margin-top: 10px;
+    background: #379683;
+    color: white;
+    padding: 8px 16px;
+    border-radius: 5px;
+    text-decoration: none;
+    transition: background 0.2s ease;
+  }
+  
+  .btn:hover {
+    background: #2d7c6e;
+  }
+  
+  /* --- FOOTER --- */
+  .footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #EDB8AB;
+    color: #379683;
+  }
+  
+  /* --- RESPONSIVE --- */
+  @media (max-width: 700px) {
+    .producto {
+      flex-direction: column;
+      text-align: center;
+    }
+    .producto img {
+      width: 100%;
+      height: auto;
+    }
+    .info {
+      padding: 15px;
+    }
+  }
